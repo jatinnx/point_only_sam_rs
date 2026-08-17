@@ -1,0 +1,29 @@
+# Training outputs
+runs/checkpoints/
+runs/predictions/
+runs/logs/
+data/train_point_1cmasks
+data/train_point_overlays
+data/train_point_masks
+data/val_masks_remapped
+
+# Model checkpoints
+*.pt
+*.pth
+*.ckpt
+
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
